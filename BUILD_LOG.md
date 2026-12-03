@@ -224,3 +224,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-11-29 | [resume-ats-scorer](projects/2026-11-29-resume-ats-scorer) | Score a resume against a job description for ATS keyword match | Python, nltk, sklearn |
 | 2026-11-30 | [resume-ats-scorer](projects/2026-11-30-resume-ats-scorer) | Score a resume against a job description for ATS keyword match | Python, nltk, sklearn |
 | 2026-12-01 | [resume-ats-scorer](projects/2026-12-01-resume-ats-scorer) | Score a resume against a job description for ATS keyword match | Python, nltk, sklearn |
+| 2026-12-03 | [naukri-job-scraper](projects/2026-12-03-naukri-job-scraper) | Scrape Naukri.com job listings by keyword and save to CSV | Python, selenium, pandas |
