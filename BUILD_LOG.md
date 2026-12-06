@@ -227,3 +227,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-03 | [naukri-job-scraper](projects/2026-12-03-naukri-job-scraper) | Scrape Naukri.com job listings by keyword and save to CSV | Python, selenium, pandas |
 | 2026-12-04 | [3d-portfolio-landing-page](projects/2026-12-04-3d-portfolio-landing-page) | Minimal 3D animated portfolio page using Three.js and vanilla JS | HTML, CSS, JavaScript, Three.js |
 | 2026-12-05 | [resume-ats-scorer](projects/2026-12-05-resume-ats-scorer) | Score a resume against a job description for ATS keyword match | Python, nltk, sklearn |
+| 2026-12-06 | [daily-news-summarizer](projects/2026-12-06-daily-news-summarizer) | Fetch top 10 news headlines and summarize with OpenAI | Python, newsapi, openai |
