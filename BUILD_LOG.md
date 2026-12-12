@@ -233,3 +233,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-09 | [auto-git-commit-message](projects/2026-12-09-auto-git-commit-message) | Generate a conventional commit message from a git diff using OpenAI | Python, subprocess, openai |
 | 2026-12-10 | [streamlit-data-explorer](projects/2026-12-10-streamlit-data-explorer) | Upload any CSV and explore it interactively in a Streamlit dashboard | Python, streamlit, pandas, plotly |
 | 2026-12-11 | [notion-to-csv-exporter](projects/2026-12-11-notion-to-csv-exporter) | Export any Notion database to a clean CSV file via API | Python, notion-client, pandas |
+| 2026-12-12 | [csv-to-html-report](projects/2026-12-12-csv-to-html-report) | Convert any CSV file into a styled HTML table report | Python, pandas, jinja2 |
