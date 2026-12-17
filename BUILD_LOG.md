@@ -238,3 +238,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-14 | [csv-to-html-report](projects/2026-12-14-csv-to-html-report) | Convert any CSV file into a styled HTML table report | Python, pandas, jinja2 |
 | 2026-12-15 | [crypto-price-alert](projects/2026-12-15-crypto-price-alert) | Monitor crypto prices and trigger desktop notification on threshold | Python, requests, plyer |
 | 2026-12-16 | [auto-git-commit-message](projects/2026-12-16-auto-git-commit-message) | Generate a conventional commit message from a git diff using OpenAI | Python, subprocess, openai |
+| 2026-12-17 | [notion-weekly-digest](projects/2026-12-17-notion-weekly-digest) | Pull last 7 days of Notion updates and format as email digest | Python, notion-client, jinja2 |
