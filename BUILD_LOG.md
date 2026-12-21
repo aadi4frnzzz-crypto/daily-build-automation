@@ -242,3 +242,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-18 | [expense-categorizer](projects/2026-12-18-expense-categorizer) | Auto-categorize bank statement CSV using keyword rules | Python, pandas, rich |
 | 2026-12-19 | [3d-portfolio-landing-page](projects/2026-12-19-3d-portfolio-landing-page) | Minimal 3D animated portfolio page using Three.js and vanilla JS | HTML, CSS, JavaScript, Three.js |
 | 2026-12-20 | [daily-news-summarizer](projects/2026-12-20-daily-news-summarizer) | Fetch top 10 news headlines and summarize with OpenAI | Python, newsapi, openai |
+| 2026-12-21 | [env-secret-scanner](projects/2026-12-21-env-secret-scanner) | Scan a codebase for accidentally committed secrets/API keys | Python, regex, pathlib |
