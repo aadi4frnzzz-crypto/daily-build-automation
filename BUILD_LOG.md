@@ -245,3 +245,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-21 | [env-secret-scanner](projects/2026-12-21-env-secret-scanner) | Scan a codebase for accidentally committed secrets/API keys | Python, regex, pathlib |
 | 2026-12-22 | [streamlit-data-explorer](projects/2026-12-22-streamlit-data-explorer) | Upload any CSV and explore it interactively in a Streamlit dashboard | Python, streamlit, pandas, plotly |
 | 2026-12-23 | [github-repo-stats-dashboard](projects/2026-12-23-github-repo-stats-dashboard) | Pull your GitHub repo stats and generate a visual HTML dashboard | Python, requests, matplotlib |
+| 2026-12-24 | [expense-categorizer](projects/2026-12-24-expense-categorizer) | Auto-categorize bank statement CSV using keyword rules | Python, pandas, rich |
