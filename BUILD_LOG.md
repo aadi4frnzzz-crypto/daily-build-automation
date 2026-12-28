@@ -249,3 +249,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-25 | [pine-script-backtester](projects/2026-12-25-pine-script-backtester) | Parse TradingView Pine Script strategy results CSV and compute metrics | Python, pandas, matplotlib |
 | 2026-12-26 | [stock-price-tracker](projects/2026-12-26-stock-price-tracker) | Fetch live stock prices via Yahoo Finance API and log to CSV | Python, yfinance, pandas |
 | 2026-12-27 | [ai-flashcard-generator](projects/2026-12-27-ai-flashcard-generator) | Convert any text/PDF into Anki-compatible flashcards using OpenAI | Python, openai, pdfplumber, csv |
+| 2026-12-28 | [mcp-tool-builder](projects/2026-12-28-mcp-tool-builder) | Scaffold a new MCP tool server with boilerplate for Claude integration | Python, fastapi, pydantic |
