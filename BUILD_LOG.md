@@ -252,3 +252,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-28 | [mcp-tool-builder](projects/2026-12-28-mcp-tool-builder) | Scaffold a new MCP tool server with boilerplate for Claude integration | Python, fastapi, pydantic |
 | 2026-12-29 | [expense-categorizer](projects/2026-12-29-expense-categorizer) | Auto-categorize bank statement CSV using keyword rules | Python, pandas, rich |
 | 2026-12-30 | [auto-git-commit-message](projects/2026-12-30-auto-git-commit-message) | Generate a conventional commit message from a git diff using OpenAI | Python, subprocess, openai |
+| 2026-12-31 | [stock-price-tracker](projects/2026-12-31-stock-price-tracker) | Fetch live stock prices via Yahoo Finance API and log to CSV | Python, yfinance, pandas |
