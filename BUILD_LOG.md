@@ -254,3 +254,4 @@ Auto-generated log of every project built by the daily automation pipeline.
 | 2026-12-30 | [auto-git-commit-message](projects/2026-12-30-auto-git-commit-message) | Generate a conventional commit message from a git diff using OpenAI | Python, subprocess, openai |
 | 2026-12-31 | [stock-price-tracker](projects/2026-12-31-stock-price-tracker) | Fetch live stock prices via Yahoo Finance API and log to CSV | Python, yfinance, pandas |
 | 2027-01-01 | [github-repo-stats-dashboard](projects/2027-01-01-github-repo-stats-dashboard) | Pull your GitHub repo stats and generate a visual HTML dashboard | Python, requests, matplotlib |
+| 2027-01-02 | [whatsapp-message-analyzer](projects/2027-01-02-whatsapp-message-analyzer) | Analyze exported WhatsApp chat for word frequency and activity patterns | Python, pandas, matplotlib |
